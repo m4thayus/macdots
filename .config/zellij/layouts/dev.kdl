@@ -82,29 +82,12 @@ layout {
         }
     }
 
-    tab name="personal" {
-        pane split_direction="vertical" {
-            pane cwd="$HOME/Projects/phylactery" command="/Users/matt/.config/zellij/run" close_on_exit=true {
-                args "toys github prune local"
-            }
-            pane cwd="$HOME/Projects/white-room" command="/Users/matt/.config/zellij/run" close_on_exit=true {
-                args "toys github prune local"
-            }
-        }
+    tab name="mercury" cwd="$MERCURY_BASE_PATH" {
+        pane
     }
 
-    tab name="mercury" {
-        pane split_direction="vertical" {
-            pane cwd="$MERCURY_BASE_PATH"
-            pane split_direction="horizontal" {
-                pane cwd="$MERCURY_BASE_PATH/livelabs" command="/Users/matt/.config/zellij/run" close_on_exit=true {
-                    args "toys github prune local"
-                }
-                pane cwd="$MERCURY_BASE_PATH/psychopomp" command="/Users/matt/.config/zellij/run" close_on_exit=true {
-                    args "toys github prune local"
-                }
-            }
-        }
+    tab name="personal" cwd="$HOME/Projects" {
+        pane
     }
 
     tab name="production" cwd="$HOME" {
